@@ -1,0 +1,177 @@
+.page {
+    padding-bottom: 5rem;
+    background: var(--bg);
+}
+
+.content {
+    max-width: 900px;
+    margin: 2rem auto 0;
+}
+
+.nomadBanner {
+    background: #f8f9fa;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.nomadText h2 {
+    font-size: 1.2rem;
+    color: var(--navy);
+    margin-bottom: 0.5rem;
+}
+
+.nomadText p {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+.nomadImg img {
+    height: 40px;
+}
+
+.formCard {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    padding: 2.5rem;
+}
+
+.title {
+    font-size: 1.5rem;
+    color: var(--navy);
+    margin-bottom: 1.5rem;
+}
+
+.passengerHeader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 1rem;
+}
+
+.passIndex {
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.passType {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    background: var(--bg);
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.field label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.input {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    font-size: 0.92rem;
+    font-family: inherit;
+    outline: none;
+    transition: var(--transition);
+}
+
+.input:focus {
+    border-color: var(--gold);
+}
+
+.radioGroup {
+    display: flex;
+    gap: 1.5rem;
+    padding: 0.5rem 0;
+}
+
+.radio {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.88rem;
+    cursor: pointer;
+}
+
+.sectionTitle {
+    font-size: 1.25rem;
+    color: var(--navy);
+    margin-bottom: 1.5rem;
+}
+
+.phoneInput {
+    display: flex;
+}
+
+.prefix {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-right: none;
+    padding: 0 1rem;
+    display: flex;
+    align-items: center;
+    font-size: 0.92rem;
+    border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+}
+
+.phoneInput .input {
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    flex: 1;
+}
+
+.optIn {
+    margin-bottom: 2.5rem;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.88rem;
+    cursor: pointer;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nomadBanner {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .formCard {
+        padding: 1.5rem;
+    }
+}

@@ -1,0 +1,138 @@
+.page {
+    padding-bottom: 5rem;
+    background: var(--bg);
+}
+
+.card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    padding: 2.5rem;
+    margin-top: 2rem;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.title {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 1rem;
+}
+
+.itinerary {
+    margin-bottom: 2.5rem;
+}
+
+.segment {
+    background: var(--bg);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-light);
+}
+
+.date {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 1.25rem;
+}
+
+.flightRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.leg {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.timeBox {
+    display: flex;
+    flex-direction: column;
+}
+
+.time {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--navy);
+}
+
+.airport {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.arrow {
+    font-size: 1.2rem;
+    color: var(--gold);
+}
+
+.meta {
+    text-align: right;
+}
+
+.id {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.cabin {
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.ecoSummary {
+    display: flex;
+    gap: 1.25rem;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    margin-bottom: 2.5rem;
+}
+
+.ecoIcon {
+    font-size: 1.75rem;
+}
+
+.ecoText h3 {
+    font-size: 1rem;
+    color: #064e3b;
+    margin-bottom: 0.35rem;
+}
+
+.ecoText p {
+    font-size: 0.88rem;
+    color: #065f46;
+    line-height: 1.5;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+@media (max-width: 600px) {
+    .flightRow {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .actions {
+        flex-direction: column-reverse;
+    }
+
+    .meta {
+        text-align: left;
+    }
+}

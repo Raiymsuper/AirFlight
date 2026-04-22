@@ -1,0 +1,71 @@
+.stepper {
+    display: flex;
+    align-items: center;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 0 1.5rem;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 0.75rem;
+    white-space: nowrap;
+    position: relative;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-weight: 500;
+    flex-shrink: 0;
+}
+
+.step.active {
+    color: var(--navy);
+    font-weight: 600;
+    border-bottom: 3px solid var(--gold);
+}
+
+.step.completed {
+    color: var(--eco-green);
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    font-size: 0.9rem;
+}
+
+.label {
+    font-size: 0.82rem;
+}
+
+.connector {
+    width: 40px;
+    height: 1px;
+    background: var(--border);
+    margin-left: 0.75rem;
+    flex-shrink: 0;
+}
+
+.step.completed .connector {
+    background: var(--eco-green);
+}
+
+@media (max-width: 768px) {
+    .label {
+        display: none;
+    }
+
+    .connector {
+        width: 20px;
+    }
+
+    .step {
+        padding: 0.75rem 0.5rem;
+    }
+}

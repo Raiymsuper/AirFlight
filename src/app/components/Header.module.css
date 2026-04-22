@@ -1,0 +1,260 @@
+.header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--white);
+}
+
+/* Top notification bar */
+.topBar {
+    background: var(--bg);
+    padding: 0.5rem 1.5rem;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    text-align: center;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.notice {
+    display: inline;
+}
+
+.noticeLink {
+    color: var(--navy);
+    font-weight: 600;
+}
+
+/* Main nav */
+.nav {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 0 1.5rem;
+}
+
+.navInner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    height: 68px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo:hover {
+    opacity: 0.85;
+}
+
+/* Nav links */
+.navLinks {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    flex: 1;
+}
+
+.navLink {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    border-radius: var(--radius-sm);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+    transition: var(--transition);
+}
+
+.navLink:hover {
+    color: var(--gold);
+    background: var(--bg);
+}
+
+.navLinkActive {
+    color: var(--gold);
+    font-weight: 600;
+}
+
+/* Dropdown */
+.navDropdown {
+    position: relative;
+}
+
+.dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    padding: 1.5rem;
+    min-width: 280px;
+    z-index: 200;
+    animation: slideDown 0.2s ease-out;
+}
+
+.dropdownTitle {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 1rem;
+}
+
+.dropdownLink {
+    display: block;
+    padding: 0.4rem 0;
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+}
+
+.dropdownLink:hover {
+    color: var(--navy);
+}
+
+.newBadge {
+    display: inline-block;
+    padding: 0.1rem 0.4rem;
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: var(--white);
+    background: var(--eco-green);
+    border-radius: 4px;
+    margin-left: 0.25rem;
+    text-transform: uppercase;
+}
+
+.dropdownPromo {
+    margin-top: 1rem;
+}
+
+.promoCard {
+    background: var(--navy);
+    color: var(--white);
+    padding: 1.25rem;
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.promoCard strong {
+    font-size: 1rem;
+}
+
+.promoCard span {
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+/* Right actions */
+.navActions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-shrink: 0;
+}
+
+.searchBtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--text-primary);
+    padding: 0.4rem;
+    border-radius: 50%;
+    transition: var(--transition);
+}
+
+.searchBtn:hover {
+    background: var(--bg);
+}
+
+.langSwitch {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: 0.25rem 0.35rem;
+    border-radius: 4px;
+}
+
+.langSwitch:hover {
+    color: var(--navy);
+    background: var(--bg);
+}
+
+.loginBtn {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    padding: 0.4rem 0.75rem;
+    border-radius: var(--radius-sm);
+}
+
+.loginBtn:hover {
+    background: var(--bg);
+    color: var(--navy);
+}
+
+.mobileToggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--text-primary);
+    padding: 0.4rem;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 900px) {
+    .navLinks {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        flex-direction: column;
+        padding: 1rem;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+    }
+
+    .navLinksOpen {
+        display: flex;
+    }
+
+    .mobileToggle {
+        display: block;
+    }
+
+    .langSwitch {
+        display: none;
+    }
+
+    .searchBtn {
+        display: none;
+    }
+}

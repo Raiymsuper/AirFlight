@@ -1,0 +1,288 @@
+.page {
+    padding-bottom: 5rem;
+    background: var(--bg);
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.main {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 2.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.title {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--navy);
+}
+
+/* Collapsible */
+.collapsible {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+.collapsibleHeader {
+    padding: 1rem 1.5rem;
+    background: var(--bg);
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.collapsibleContent {
+    padding: 1.5rem;
+    border-top: 1px solid var(--border-light);
+}
+
+.flightDetail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flightTimes {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.timePoint {
+    display: flex;
+    flex-direction: column;
+}
+
+.timePoint strong {
+    font-size: 1.1rem;
+    color: var(--navy);
+}
+
+.timePoint span {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.duration {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    padding: 0 1rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.flightMeta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.airline {
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.number {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* Passenger */
+.passengerSummary {
+    margin: 2rem 0;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-light);
+}
+
+.passengerSummary h3 {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.passRow {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: var(--text-primary);
+}
+
+.passNomad {
+    color: var(--gold);
+    font-weight: 600;
+}
+
+/* IMPACT DASHBOARD */
+.impactDashboard {
+    background: #fdfcf8;
+    border: 1px solid var(--gold);
+    border-radius: var(--radius-md);
+    padding: 2rem;
+    margin: 2.5rem 0;
+}
+
+.impactHeader {
+    margin-bottom: 1.5rem;
+}
+
+.impactBadge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.25rem 0.75rem;
+    background: var(--white);
+    border: 1px solid rgba(196, 168, 98, 0.3);
+    border-radius: 50px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 0.75rem;
+}
+
+.impactHeader h2 {
+    font-size: 1.2rem;
+    color: var(--navy);
+}
+
+.impactGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.impactCard {
+    background: var(--white);
+    padding: 1.25rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.impactIcon {
+    font-size: 1.5rem;
+}
+
+.impactText {
+    display: flex;
+    flex-direction: column;
+}
+
+.impactText strong {
+    font-size: 0.95rem;
+    color: var(--navy);
+}
+
+.impactText span {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.impactFooter {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    font-style: italic;
+}
+
+/* Terms */
+.terms {
+    margin-top: 2rem;
+}
+
+.checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.4;
+    cursor: pointer;
+}
+
+.checkbox a {
+    color: var(--info);
+    text-decoration: none;
+}
+
+/* Sidebar */
+.priceCard {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-md);
+    position: sticky;
+    top: 2rem;
+}
+
+.priceCard h3 {
+    font-size: 1.1rem;
+    color: var(--navy);
+    margin-bottom: 1.25rem;
+}
+
+.priceBreakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 0.88rem;
+    margin-bottom: 1.5rem;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+}
+
+.esgLine {
+    color: var(--eco-green);
+    font-weight: 600;
+}
+
+.total {
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+    margin-top: 0.5rem;
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: var(--navy);
+}
+
+.nomadTeaser {
+    background: #fef9c3;
+    padding: 0.75rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    color: #854d0e;
+    margin-bottom: 1.5rem;
+}
+
+.btn-block {
+    width: 100%;
+    justify-content: center;
+}
+
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .impactGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+    }
+}

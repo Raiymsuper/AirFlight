@@ -1,0 +1,301 @@
+.page {
+    padding-bottom: 5rem;
+    background: var(--bg);
+}
+
+.title {
+    font-size: 1.5rem;
+    color: var(--navy);
+    margin: 2rem 0;
+}
+
+.subTitle {
+    font-size: 1.2rem;
+    color: var(--navy);
+    margin: 3rem 0 1.5rem;
+}
+
+/* Privileges Grid */
+.privilegesGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.privilegeCard {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.75rem;
+}
+
+.privilegeIcon {
+    font-size: 2rem;
+}
+
+.privilegeText h3 {
+    font-size: 1rem;
+    color: var(--navy);
+    margin-bottom: 0.25rem;
+}
+
+.privilegeText p {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+}
+
+/* ESG CARD */
+.esgCard {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: var(--transition);
+    margin-bottom: 2rem;
+}
+
+.esgActive {
+    border-color: var(--eco-green);
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.1);
+}
+
+.esgHeader {
+    background: #f0fdf4;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #dcfce7;
+}
+
+.esgBadge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.25rem 0.75rem;
+    background: var(--white);
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--eco-green);
+    margin-bottom: 0.5rem;
+}
+
+.esgTitleBlock h2 {
+    font-size: 1.25rem;
+    color: #064e3b;
+}
+
+.esgBody {
+    padding: 2rem;
+}
+
+.esgInfo {
+    margin-bottom: 2rem;
+}
+
+.esgInfo p {
+    font-size: 1rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.esgSecondary {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+}
+
+.esgControls {
+    border-top: 1px solid var(--border-light);
+    padding-top: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    animation: fadeIn 0.4s ease-out;
+}
+
+.levelSelector label,
+.paymentSelector label {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.levelButtons,
+.payToggle {
+    display: flex;
+    background: var(--bg);
+    padding: 0.3rem;
+    border-radius: 8px;
+    gap: 0.3rem;
+}
+
+.levelButtons button,
+.payToggle button {
+    flex: 1;
+    padding: 0.6rem;
+    border: none;
+    background: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    cursor: pointer;
+    border-radius: 6px;
+    transition: var(--transition);
+}
+
+.levelActive,
+.payActive {
+    background: var(--white) !important;
+    color: var(--navy) !important;
+    box-shadow: var(--shadow-sm);
+}
+
+.impactVisual {
+    grid-column: span 2;
+    background: linear-gradient(135deg, #1a3b4a 0%, #0d1b3e 100%);
+    border-radius: var(--radius-md);
+    padding: 1.5rem 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--white);
+    margin-top: 1rem;
+}
+
+.impactItem {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.impactIcon {
+    font-size: 1.5rem;
+}
+
+.impactValue {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--eco-green);
+}
+
+.impactLabel {
+    font-size: 0.82rem;
+    opacity: 0.8;
+}
+
+.impactDivider {
+    width: 1px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.totalPrice {
+    text-align: right;
+}
+
+.totalLabel {
+    display: block;
+    font-size: 0.75rem;
+    opacity: 0.7;
+    margin-bottom: 0.25rem;
+}
+
+.totalValue {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--gold);
+}
+
+/* Other Services */
+.servicesGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.serviceItem {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.serviceItem img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.serviceInfo {
+    padding: 1.25rem;
+}
+
+.serviceInfo h4 {
+    font-size: 0.95rem;
+    color: var(--navy);
+    margin-bottom: 0.25rem;
+}
+
+.serviceInfo p {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 900px) {
+
+    .privilegesGrid,
+    .servicesGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .esgControls {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .impactVisual {
+        grid-column: span 1;
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+
+    .impactDivider {
+        width: 100%;
+        height: 1px;
+    }
+
+    .esgHeader {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+}
